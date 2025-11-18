@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Avvari Venkatesh — Portfolio</title>
+  <meta name="description" content="Avvari Venkatesh — Java Full Stack Developer, AI integrator. Spring Boot, React, MySQL, LLMs.">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Theme color for mobile -->
+  <meta name="theme-color" content="#0f1724">
+</head>
+<body>
+
+  <!-- Animated background blobs -->
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand logo" href="#hero" aria-label="Go to top">
+  <span class="logo-icon"><i class="fa-solid fa-code"></i></span>
+  <span class="logo-text">Avvari <strong>Venkatesh</strong></span>
+</a>
+
+
+      <nav class="nav" id="nav" role="navigation" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero" tabindex="-1" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div class="hero-left">
+        <h1 id="hero-title">Hi, I'm <span>Avvari Venkatesh</span></h1>
+        <p class="lead">
+          Java Full Stack Developer • AI-integrator — I build scalable web apps with Spring Boot, React, Hibernate & MySQL, and add LLM-powered features using Spring AI.
+        </p>
+
+        <div class="hero-cta">
+  <a class="btn primary" href="#projects">
+    See Projects
+  </a>
+
+  <a class="btn ghost" href="mailto:avvarivenkatesh0714@gmail.com">
+    Contact
+  </a>
+
+  <!-- NEW RESUME BUTTON -->
+  <a class="btn resume-btn" 
+     href="documents/Avvari_Venkatesh_Java_FullStack_Developer_Resume.pdf" 
+     download>
+    <i class="fa-solid fa-file-arrow-down"></i> Resume
+  </a>
+</div>
+
+
+        <ul class="socials" aria-label="Social">
+          <li><a href="https://www.linkedin.com/in/avvari-venkatesh/" target="_blank" rel="noreferrer"><i class="fab fa-linkedin-in" aria-hidden="true"></i><span class="sr-only">LinkedIn</span></a></li>
+          <li><a href="https://github.com/Avvarivenkatesh0714" target="_blank" rel="noreferrer"><i class="fab fa-github" aria-hidden="true"></i><span class="sr-only">GitHub</span></a></li>
+          <li><a href="#" target="_blank" rel="noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i><span class="sr-only">Website</span></a></li>
+        </ul>
+
+        <!-- Quick skill chips -->
+        <div class="quick-chips" aria-hidden="true">
+          <span class="chip"><i class="fa-brands fa-java"></i> Java</span>
+          <span class="chip"><i class="fa-brands fa-react"></i> React</span>
+          <span class="chip"><i class="fa-solid fa-brain"></i> AI</span>
+        </div>
+      </div>
+
+      <aside class="hero-right card" aria-label="Profile card">
+        <div class="profile-wrap" role="img" aria-label="Profile photo of Avvari Venkatesh">
+          <img src="images/venkatesh.jpg" alt="Avvari Venkatesh" class="profile-photo" />
+          <div class="profile-badge">B.E. CSE • CGPA 9.03</div>
+        </div>
+
+        <div class="quick-stats" role="list" aria-hidden="false">
+          <div role="listitem">
+            <i class="fa-solid fa-building"></i>
+            <strong>Internship</strong><span>Skyllx Technologies (Apr–Sep 2025)</span>
+          </div>
+          <div role="listitem">
+            <i class="fa-solid fa-rocket"></i>
+            <strong>Projects</strong><span>AI Resume Rater, ExamPro AI</span>
+          </div>
+          <div role="listitem">
+            <i class="fa-solid fa-fire"></i>
+            <strong>DSA</strong><span>100+ problems</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <main>
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="container grid grid-2">
+        <div class="about-card card" id="about-card">
+          <h2><i class="fa-solid fa-user-astro"></i> About</h2>
+          <p>
+            I'm a Java Full Stack Developer and AI enthusiast focused on building production-grade systems using Spring Boot, React, Hibernate and MySQL.
+            I integrate LLM APIs with Spring AI for intelligent features and deploy via CI/CD to Render/Netlify.
+          </p>
+
+          <ul class="contact-list">
+            <li><strong>Email:</strong> <a href="mailto:avvarivenkatesh0714@gmail.com">avvarivenkatesh0714@gmail.com</a></li>
+            <li><strong>Location:</strong> Bengaluru, Karnataka</li>
+            <li><strong>Phone:</strong> +91-7204089166</li>
+          </ul>
+        </div>
+
+        <div class="skills-card card" id="skills-card">
+          <h2><i class="fa-solid fa-wrench"></i> Highlights & Tools</h2>
+          <div class="pill-grid">
+            <span class="pill"><i class="fa-brands fa-java"></i> Java</span>
+            <span class="pill"><i class="fa-brands fa-react"></i> React</span>
+            <span class="pill"><i class="fa-solid fa-lock"></i> JWT</span>
+            <span class="pill"><i class="fa-solid fa-database"></i> MySQL</span>
+            <span class="pill"><i class="fa-solid fa-robot"></i> Spring AI</span>
+            <span class="pill"><i class="fa-solid fa-file-code"></i> Apache Tika</span>
+          </div>
+
+          <h3 style="margin-top:16px">Tooling</h3>
+          <div class="tool-grid">
+            <span><i class="fa-solid fa-cubes"></i> Maven</span>
+            <span><i class="fa-solid fa-code-branch"></i> Git</span>
+            <span><i class="fa-brands fa-postman"></i> Postman</span>
+            <span><i class="fa-solid fa-terminal"></i> VS Code</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2><i class="fa-solid fa-chart-simple"></i> Skills & Proficiency</h2>
+
+        <div class="skill-bars">
+          <div class="skill">
+            <div class="skill-head">
+              <div class="skill-left"><i class="fa-brands fa-java"></i><strong>Java & Spring Boot</strong></div>
+              <div class="skill-right">90%</div>
+            </div>
+            <div class="bar"><div class="bar-inner" style="width:90%"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-head">
+              <div class="skill-left"><i class="fa-brands fa-react"></i><strong>React.js</strong></div>
+              <div class="skill-right">80%</div>
+            </div>
+            <div class="bar"><div class="bar-inner" style="width:80%"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-head">
+              <div class="skill-left"><i class="fa-solid fa-brain"></i><strong>AI / LLM Integration</strong></div>
+              <div class="skill-right">75%</div>
+            </div>
+            <div class="bar"><div class="bar-inner" style="width:75%"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-head">
+              <div class="skill-left"><i class="fa-solid fa-database"></i><strong>DB & ORM (MySQL)</strong></div>
+              <div class="skill-right">85%</div>
+            </div>
+            <div class="bar"><div class="bar-inner" style="width:85%"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE / TIMELINE -->
+    <section id="experience" class="section alt">
+      <div class="container">
+        <h2><i class="fa-solid fa-briefcase"></i> Experience & Timeline</h2>
+
+        <div class="timeline">
+          <div class="timeline-item card">
+            <div class="timeline-icon"><i class="fa-solid fa-building"></i></div>
+            <div class="time">Apr 2025 — Sep 2025</div>
+            <div class="timeline-content">
+              <h3>Java Full Stack Developer Intern — Skyllx Technologies</h3>
+              <ul>
+                <li>Built full-stack apps using Spring Boot, React & MySQL; improved performance & maintainability.</li>
+                <li>Implemented JWT-based auth and LLM-powered features with Spring AI.</li>
+                <li>Automated CI/CD & containerized deployments to Render.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- add more timeline items as needed -->
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2><i class="fa-solid fa-diagram-project"></i> Selected Projects</h2>
+
+        <div class="project-controls" role="tablist" aria-label="Filter projects">
+          <button class="chip active" data-filter="all" role="tab">All</button>
+          <button class="chip" data-filter="web" role="tab">Web</button>
+          <button class="chip" data-filter="ai" role="tab">AI</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card card" data-type="ai web" aria-labelledby="p1-title">
+            <img src="images/project-resume.jpg" alt="AI-Powered Resume Rater screenshot">
+            <div class="project-body">
+              <h3 id="p1-title">AI-Powered Resume Rater</h3>
+              <p class="muted">Spring Boot, React, MySQL, JWT, Apache Tika, LLM APIs (Spring AI). ATS-style scoring, parsing & recommendations.</p>
+
+              <div class="tech-badges">
+                <span class="tech"><i class="fa-brands fa-java"></i> Java</span>
+                <span class="tech"><i class="fa-brands fa-react"></i> React</span>
+                <span class="tech"><i class="fa-solid fa-brain"></i> LLM</span>
+              </div>
+
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noreferrer"><i class="fa-solid fa-eye"></i> Live</a>
+                <a href="https://github.com/Avvarivenkatesh0714" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card card" data-type="ai web" aria-labelledby="p2-title">
+            <img src="images/project-exampro.jpg" alt="ExamPro AI screenshot">
+            <div class="project-body">
+              <h3 id="p2-title">ExamPro AI</h3>
+              <p class="muted">Spring Boot, OCR, Spring AI, Hibernate — automatic question extraction and answer generation for exam prep.</p>
+
+              <div class="tech-badges">
+                <span class="tech"><i class="fa-solid fa-graduation-cap"></i> OCR</span>
+                <span class="tech"><i class="fa-brands fa-java"></i> Spring</span>
+                <span class="tech"><i class="fa-brands fa-react"></i> React</span>
+              </div>
+
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noreferrer"><i class="fa-solid fa-eye"></i> Live</a>
+                <a href="https://github.com/Avvarivenkatesh0714" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- add more project cards here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS & EDUCATION -->
+    <section id="certifications" class="section alt">
+      <div class="container grid grid-2">
+        <div class="card">
+          <h2><i class="fa-solid fa-certificate"></i> Certifications</h2>
+          <ul class="simple-list">
+            <li>Postman API Fundamentals Student Expert</li>
+            <li>Fundamentals of Digital Marketing — Google</li>
+            <li>Presented paper at IEEE ICKECS</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+          <p><strong>Adichunchanagiri Institute Of Technology</strong> — B.E. Computer Science & Engineering (Dec 2021 – Jun 2025) • CGPA: 9.03/10</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <h2><i class="fa-solid fa-trophy"></i> Achievements</h2>
+        <ul class="ach-list">
+          <li>Solved 100+ DSA problems (LeetCode & HackerRank).</li>
+          <li>Built a LinkedIn tech community of ~4K developers.</li>
+          <li>Presented IEEE paper on AI job & learning path recommender system (Apr 2025).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section alt contact-section">
+      <div class="container grid grid-2">
+        <div class="card">
+          <h2><i class="fa-solid fa-hands"></i> Let's talk</h2>
+          <p>Open to internships / full-time roles in Full-Stack & AI-integrations. I usually reply within a day for collaboration inquiries.</p>
+
+          <p><strong>Email</strong><br><a href="mailto:avvarivenkatesh0714@gmail.com">avvarivenkatesh0714@gmail.com</a></p>
+          <p><strong>Phone</strong><br>+91-7204089166</p>
+
+          <div class="small-note">Resume used to create this site. (Content pulled from uploaded PDF)</div>
+        </div>
+
+        <form class="card contact-form" id="contact-form" action="mailto:avvarivenkatesh0714@gmail.com" method="post" enctype="text/plain" aria-label="Contact form">
+          <label>
+            <span>Your name</span>
+            <input type="text" name="name" required placeholder="Your full name" />
+          </label>
+
+          <label>
+            <span>Your email</span>
+            <input type="email" name="email" required placeholder="you@example.com" />
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" placeholder="How can I help?"></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send</button>
+            <button type="reset" class="btn ghost">Reset</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <span>© <span id="year"></span> Avvari Venkatesh — Built with ❤️</span>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="#hero">Top</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
